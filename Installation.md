@@ -62,3 +62,4 @@ Now you can select the following scripts:
 
 ![grafik](https://github.com/CansteinBerlin/JsMacros-Scripts/assets/4140635/475401c0-f1f2-4071-b08d-4b65921a0920)
 
+> Even if the folder separator is "\" in the operating system _Windows_, it is displayed with "/" in the overview.
