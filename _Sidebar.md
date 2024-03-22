@@ -1,3 +1,3 @@
 #### [[Home]]
 #### Installation
-- [[Installation Steps]]
+- [[Installation]]
