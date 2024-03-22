@@ -18,7 +18,7 @@ To install the mod, go to your Minecraft installation directory (by default, thi
 
 # 3. Installation of the Language Extensions
 
-Normally, the JsMacros scripts run via Java. To script in other languages, you can install and use the supported [language extensions](https://jsmacros.wagyourtail.xyz/extensions.html).
+Normally, the JsMacros scripts run via Java. To script in other languages, you can install and use the supported [Language Extensions](https://jsmacros.wagyourtail.xyz/extensions.html).
 
 ## For Python
 
