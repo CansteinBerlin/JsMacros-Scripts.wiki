@@ -37,3 +37,28 @@ You can unzip the "JsMacros-Scripts-main.zip" file using a standard archiving pr
 To install the scripts, go to your Minecraft installation directory (by default, this is `C:\Users\<name>\AppData\Roaming\.minecraft`) and put the downloaded folders in `JsMacros-Scripts-main\scripts` in the `.\config\jsMacros\Macros` folder. (The folder should already exist as a result of the last step.)
 
 ![grafik](https://github.com/CansteinBerlin/JsMacros-Scripts/assets/4140635/2be69010-ff64-460a-9b65-9840bcf120be)
+
+# 5. Start Minecraft with the chosen Mod-Loader
+
+Now start the Minecraft launcher and select the newly created profile of the mod loader (here in the example: Fabric).
+
+> If no profile has been created yet, try to fix it by restarting your computer.
+
+![grafik](https://github.com/CansteinBerlin/JsMacros-Scripts/assets/4140635/986a3522-222d-4899-8dd2-41e75cf2dfdc)
+
+Start the game.
+
+# 6. Adding the scripts
+
+To link the Canstein scripts at JsMacros and assign shortcuts, open the "JS Macros Menu" (by default with the "K" key).
+
+New scripts can be linked with "+".
+
+![grafik](https://github.com/CansteinBerlin/JsMacros-Scripts/assets/4140635/ac3d23a0-c0ec-49ad-99d4-b1cbd1013845)
+
+Now you can select the following scripts:
+- `.\PlotsGUI\MainWindow-Admin.py` - Python script for the workshop moderation (**recommended** for team members)
+- `.\PlayerGUI\UserGui.py` - Python script for the guests (**optional**, useful to show / test the script)
+
+![grafik](https://github.com/CansteinBerlin/JsMacros-Scripts/assets/4140635/475401c0-f1f2-4071-b08d-4b65921a0920)
+
