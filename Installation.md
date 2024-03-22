@@ -60,6 +60,12 @@ Now you can select the following scripts:
 - `.\PlotsGUI\MainWindow-Admin.py` - Python script for the workshop moderation (**recommended** for team members)
 - `.\PlayerGUI\UserGui.py` - Python script for the guests (**optional**, useful to show / test the script)
 
+Define a desired button to execute the script and enable it.
+
 ![grafik](https://github.com/CansteinBerlin/JsMacros-Scripts/assets/4140635/475401c0-f1f2-4071-b08d-4b65921a0920)
 
 > Even if the folder separator is "\" in the operating system _Windows_, it is displayed with "/" in the overview.
+
+# Done
+
+If one of the defined keys is now pressed, the corresponding tool GUI opens.
