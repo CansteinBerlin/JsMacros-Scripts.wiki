@@ -2,7 +2,7 @@
 
 The required Minecraft mod "JsMacros" is available in the latest versions for the mod loaders "Forge", "NeoForge" and "Fabric". One of these mod loaders must be installed first.
 
-## Best-Practis: Fabric
+## Best-Practice: Fabric
 
 In the example of the mod loader Fabric, go to the official project page [fabricmc.net](https://fabricmc.net) and download the Fabric-Installer as an ".exe" or ".jar" file via "Download".
 
