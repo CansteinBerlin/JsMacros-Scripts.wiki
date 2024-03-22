@@ -22,7 +22,7 @@ Normally, the JsMacros scripts run via Java. To script in other languages, you c
 
 ## For Python
 
-For the Canstein scripts provided here, the Python language extension "JsMacros-Jython" is required. You can find the download link [here](https://github.com/JsMacros/JsMacros-Jython/releases).
+For the Canstein scripts provided here, the Python language extension [JsMacros-Jython](https://github.com/JsMacros/JsMacros-Jython) is required. You can find the download link [here](https://github.com/JsMacros/JsMacros-Jython/releases).
 
 To install the mod, go to your Minecraft installation directory (by default, this is `C:\Users\<name>\AppData\Roaming\.minecraft`) and put the downloaded ".jar" file in the `.\config\jsMacros\LanguageExtensions` folder. (If these folders do not exist, you can simply create them manually.)
 
